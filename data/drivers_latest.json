@@ -1,16 +1,16 @@
 {
-  "timestamp_utc": "2026-12-06T21:26:55+00:00",
+  "timestamp_utc": "2026-12-07T02:49:42+00:00",
   "drivers": [
     {
       "item": "D1",
       "label": "M-P B. 5.2 - Calefacción",
-      "value": "On",
+      "value": "Off",
       "units": "Normal"
     },
     {
       "item": "D2",
       "label": "M-P B. 5.1 - Calefacción",
-      "value": "Off",
+      "value": "On",
       "units": "Normal"
     },
     {
@@ -46,7 +46,7 @@
     {
       "item": "D8",
       "label": "M-P B. 3B.2 - Sec. ACS",
-      "value": "Off",
+      "value": "On",
       "units": "Normal"
     },
     {
