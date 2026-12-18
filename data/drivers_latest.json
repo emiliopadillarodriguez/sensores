@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-17T23:55:22+00:00",
+  "timestamp_utc": "2026-12-18T04:55:21+00:00",
   "drivers": [
     {
       "item": "D1",
@@ -34,7 +34,7 @@
     {
       "item": "D6",
       "label": "ON-OFF B. 3A.2 - Prim. ACS",
-      "value": "On",
+      "value": "Off",
       "units": "Normal"
     },
     {
@@ -46,7 +46,7 @@
     {
       "item": "D8",
       "label": "M-P B. 3B.2 - Sec. ACS",
-      "value": "On",
+      "value": "Off",
       "units": "Normal"
     },
     {
